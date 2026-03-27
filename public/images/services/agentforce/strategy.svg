@@ -1,0 +1,23 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20.3688 50.98C18.8352 50.98 17.5918 49.7367 17.5918 48.203V45.665C17.5918 41.078 21.3104 37.3594 25.8975 37.3594H34.1121C38.6991 37.3594 42.4177 41.078 42.4177 45.665V48.2031C42.4177 49.7367 41.1745 50.9801 39.6407 50.9801H20.3688V50.98Z" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.052 45.5591C24.9307 45.5591 25.643 44.8467 25.643 43.968C25.643 43.0893 24.9307 42.377 24.052 42.377C23.1733 42.377 22.4609 43.0893 22.4609 43.968C22.4609 44.8467 23.1733 45.5591 24.052 45.5591Z" fill="#1F85EB"/>
+<path d="M35.9602 45.5591C36.8389 45.5591 37.5512 44.8467 37.5512 43.968C37.5512 43.0893 36.8389 42.377 35.9602 42.377C35.0815 42.377 34.3691 43.0893 34.3691 43.968C34.3691 44.8467 35.0815 45.5591 35.9602 45.5591Z" fill="#1F85EB"/>
+<path d="M11.4293 40.5494H12.7343C12.8579 40.5494 12.979 40.5602 13.097 40.58C15.25 35.093 20.5929 31.208 26.8436 31.208H33.1662C39.4167 31.208 44.7598 35.093 46.9127 40.58C47.0307 40.5603 47.1518 40.5494 47.2754 40.5494H48.5804C49.7862 40.5494 50.7636 41.5268 50.7636 42.7326V47.3055C50.7636 48.5112 49.7862 49.4887 48.5804 49.4887H47.8041C47.1062 53.5987 43.5289 56.7284 39.2202 56.7284H20.7895C16.4808 56.7284 12.9035 53.5987 12.2057 49.4887H11.4293C10.2236 49.4887 9.24609 48.5112 9.24609 47.3055V42.7326C9.24609 41.5268 10.2236 40.5494 11.4293 40.5494Z" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46.9141 40.5801C46.9141 40.5801 47.2326 41.8914 47.2802 43.7548" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.0966 40.5801C13.0966 40.5801 12.778 41.8914 12.7305 43.7548" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.4496 35.0946H5.45109C3.89672 35.0946 2.63672 33.8346 2.63672 32.2802V19.8349C2.63672 18.2805 3.89672 17.0205 5.45109 17.0205H20.0607C21.6151 17.0205 22.8751 18.2805 22.8751 19.8349V27.9289" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.2969 27.9738V19.8228C37.2969 18.2746 38.552 17.0195 40.1001 17.0195H54.5714C56.1195 17.0195 57.3746 18.2746 57.3746 19.8228V32.2905C57.3746 33.8386 56.1195 35.0937 54.5714 35.0937H48.5616" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.5098 17.02V6.43508C15.5098 4.4225 17.1413 2.79102 19.1538 2.79102H40.9363C42.9489 2.79102 44.5804 4.4225 44.5804 6.43508V17.0199" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35.7132 8.31348H21.2617" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.909 12.667H21.2617" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31.454 17.0205H26.3301" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.8095 21.9375H26.3301" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9.80086 22.7588L7.37109 26.4909L9.80086 29.5376" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.0273 29.5376L18.4572 25.8055L16.0273 22.7588" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.7232 24.1533L12.1777 28.4185" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41.6992 26.7832V28.2131" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44.5391 23.2695V25.9373" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47.3789 25.2275V27.4346" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50.2188 22.9121V27.4345" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53.0586 26.1758V29.2013" stroke="#1F85EB" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
